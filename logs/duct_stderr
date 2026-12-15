@@ -1,0 +1,66 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:23:18,294 [    INFO] Validating 33 files
+2026-12-15 02:23:32,230 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:32,685 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:32,706 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:32,880 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:32,874 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:33,649 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:33,704 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:33,736 [    INFO] [1/33] sub-TS116-3/sub-TS116-3_ses-TS116-3_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:33,836 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:34,295 [    INFO] [2/33] sub-TS112-1/sub-TS112-1_ses-TS112-1_behavior+ecephys.nwb: 14 issues
+2026-12-15 02:23:34,626 [    INFO] [3/33] sub-TS111-1/sub-TS111-1_ses-TS111-1_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:34,689 [    INFO] [4/33] sub-TS117-0/sub-TS117-0_ses-TS117-0_behavior+ecephys.nwb: 18 issues
+2026-12-15 02:23:34,861 [    INFO] [5/33] sub-TS86-2/sub-TS86-2_ses-TS86-2_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:35,645 [    INFO] [6/33] sub-TS118-0/sub-TS118-0_ses-TS118-0_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:35,646 [    INFO] [7/33] sub-TS116-0/sub-TS116-0_ses-TS116-0_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:35,847 [    INFO] [8/33] sub-TS88-3/sub-TS88-3_ses-TS88-3_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:38,024 [    INFO] [9/33] sub-TS91-2/sub-TS91-2_ses-TS91-2_behavior+ecephys.nwb: 17 issues
+2026-12-15 02:23:39,244 [    INFO] [10/33] sub-TS112-0/sub-TS112-0_ses-TS112-0_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:39,995 [    INFO] [11/33] sub-TS118-4/sub-TS118-4_ses-TS118-4_behavior+ecephys.nwb: 18 issues
+2026-12-15 02:23:40,385 [    INFO] [12/33] sub-TS90-0/sub-TS90-0_ses-TS90-0_behavior+ecephys.nwb: 17 issues
+2026-12-15 02:23:40,705 [    INFO] [13/33] sub-TS116-2/sub-TS116-2_ses-TS116-2_behavior+ecephys.nwb: 17 issues
+2026-12-15 02:23:40,831 [    INFO] [14/33] sub-TS118-2/sub-TS118-2_ses-TS118-2_behavior+ecephys.nwb: 15 issues
+2026-12-15 02:23:40,887 [    INFO] [15/33] sub-TS89-2/sub-TS89-2_ses-TS89-2_behavior+ecephys.nwb: 17 issues
+2026-12-15 02:23:41,273 [    INFO] [16/33] sub-TS117-1/sub-TS117-1_ses-TS117-1_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:42,863 [    INFO] [17/33] sub-TS114-0/sub-TS114-0_ses-TS114-0_behavior+ecephys.nwb: 14 issues
+2026-12-15 02:23:43,535 [    INFO] [18/33] sub-TS89-1/sub-TS89-1_ses-TS89-1_behavior+ecephys.nwb: 17 issues
+2026-12-15 02:23:44,934 [    INFO] [19/33] sub-TS113-2/sub-TS113-2_ses-TS113-2_behavior+ecephys.nwb: 14 issues
+2026-12-15 02:23:44,974 [    INFO] [20/33] sub-TS116-1/sub-TS116-1_ses-TS116-1_behavior+ecephys.nwb: 17 issues
+2026-12-15 02:23:45,976 [    INFO] [21/33] sub-TS114-3/sub-TS114-3_ses-TS114-3_behavior+ecephys.nwb: 17 issues
+2026-12-15 02:23:46,187 [    INFO] [22/33] sub-TS91-1/sub-TS91-1_ses-TS91-1_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:46,644 [    INFO] [23/33] sub-TS90-2/sub-TS90-2_ses-TS90-2_behavior+ecephys.nwb: 15 issues
+2026-12-15 02:23:46,778 [    INFO] [24/33] sub-TS114-1/sub-TS114-1_ses-TS114-1_behavior+ecephys.nwb: 17 issues
+2026-12-15 02:23:47,630 [    INFO] [25/33] sub-TS111-2/sub-TS111-2_ses-TS111-2_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:49,555 [    INFO] [26/33] sub-TS114-2/sub-TS114-2_ses-TS114-2_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:49,663 [    INFO] [27/33] sub-TS115-1/sub-TS115-1_ses-TS115-1_behavior+ecephys.nwb: 19 issues
+2026-12-15 02:23:50,191 [    INFO] [28/33] sub-TS115-2/sub-TS115-2_ses-TS115-2_behavior+ecephys.nwb: 18 issues
+2026-12-15 02:23:50,459 [    INFO] [29/33] sub-TS86-1/sub-TS86-1_ses-TS86-1_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:51,431 [    INFO] [30/33] sub-TS110-3/sub-TS110-3_ses-TS110-3_behavior+ecephys.nwb: 14 issues
+2026-12-15 02:23:51,535 [    INFO] [31/33] sub-TS89-3/sub-TS89-3_ses-TS89-3_behavior+ecephys.nwb: 14 issues
+2026-12-15 02:23:51,645 [    INFO] [32/33] sub-TS118-3/sub-TS118-3_ses-TS118-3_behavior+ecephys.nwb: 16 issues
+2026-12-15 02:23:51,659 [    INFO] [33/33] sub-TS113-1/sub-TS113-1_ses-TS113-1_behavior+ecephys.nwb: 17 issues
+2026-12-15 02:23:52,935 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 567
+By severity:
+  ERROR: 66
+  WARNING: 468
+  INFO: 33
+By validator:
+  nwbinspector: 534
+  dandi: 33
+By standard:
+  N/A: 534
+  DANDI-LAYOUT: 33
+2026-12-15 02:23:52,936 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.23.15Z-4075.log
+2026-12-15 02:23:53,770 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.23.53Z-13023.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
